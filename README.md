@@ -5,7 +5,7 @@
 **MS Information Systems @ Northeastern University** · Toronto, ON 🇨🇦
 
 <a href="https://linkedin.com/in/careese-chow/"><img src="https://img.shields.io/badge/LinkedIn-9B5DE5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:chow.care@northeastern.edu"><img src="https://img.shields.io/badge/Email-9B5DE5?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="mailto:careesechow@gmail.com"><img src="https://img.shields.io/badge/Email-9B5DE5?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://github.com/cowboytrex?tab=repositories"><img src="https://img.shields.io/badge/All_Repos-9B5DE5?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </div>
