@@ -15,7 +15,7 @@
 ### 🟣 About me
 
 - 🔌 **AI & IoT Engineering Intern** at GAO Tek Inc. — sensors, BLE, RFID and connected devices
-- 🎓 MS in Information Systems at Northeastern · BA in Business & Society from York University
+- 🎓 MS in Information Systems Bridge at Northeastern · BA in Business & Society from York University
 - 🛠️ I like building systems that **don't break**: fault-tolerant APIs, tested data pipelines, fraud detection
 - 🌱 Currently exploring: IoT, embedded systems and physical AI
 - 📫 Open to **Summer 2027 internships** in software, data and AI
